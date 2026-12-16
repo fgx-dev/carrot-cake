@@ -1,0 +1,17 @@
+{
+  "name": "release-notes-generator",
+  "version": "0.1.0",
+  "description": "CLI tool to generate cross-repository release notes across Git submodules and manifests",
+  "type": "module",
+  "bin": {
+    "release-notes": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/**/*.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
